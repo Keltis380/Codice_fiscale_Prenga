@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calcolatore Codice Fiscale</title>
+    <link rel="stylesheet" href="Style/CSS.css">
+</head>
+
+<body>
+    <main>
+        <h1>Calcolatore del Codice Fiscale</h1>
+        <p>Inserisci i tuoi dati personali per calcolare il codice fiscale</p>
+
+        <br>
+
+        <label for="cognome">Cognome:</label>
+        <input type="text" id="cognome" placeholder="Es.: Rossi">
+
+        <br><br>
+
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" placeholder="Es.: Luca">
+
+        <br><br>
+
+        <label for="sesso">Sesso:</label>
+        <select id="sesso">
+            <option value="">Seleziona</option>
+            <option value="F">Femmina</option>
+            <option value="M">Maschio</option>
+        </select>
+
+        <br><br>
+
+        <label>Carica il file dei comuni:</label>
+        <br><br>
+        <input type="file" id="fileComuni" onchange="caricaComuni(this)">
+
+        <br><br>
+
+        <label for="comuneNascita">Comune di nascita:</label>
+        <br><br>
+        <input type="text" id="comuneNascita" placeholder="Es.: Roma">
+
+        <br><br>
+
+        <label for="dataNascita">Data di nascita:</label>
+        <input type="date" id="dataNascita">
+
+        <br><br>
+
+        <button onclick="calcolaCodiceFiscale()">Calcola codice fiscale</button>
+
+        <br><br>
+
+        <div id="risultato">Codice fiscale calcolato: </div>
+    </main>
+
+    <script src="Script/Script.js"></script>
+</body>
+</html>
